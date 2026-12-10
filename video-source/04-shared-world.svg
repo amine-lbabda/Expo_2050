@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#203b42"/><stop offset=".5" stop-color="#8aa08c"/><stop offset=".76" stop-color="#e4af73"/><stop offset="1" stop-color="#d5bc8e"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#388f94"/><stop offset="1" stop-color="#14536a"/></linearGradient><linearGradient id="glass" x2="1"><stop stop-color="#22566b"/><stop offset="1" stop-color="#4bb1b3"/></linearGradient><radialGradient id="sun"><stop stop-color="#fff1cc"/><stop offset=".6" stop-color="#f5c27d"/><stop offset="1" stop-color="#f5c27d" stop-opacity="0"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#sky)"/><circle cx="1327" cy="335" r="175" fill="url(#sun)"/><circle cx="1327" cy="335" r="60" fill="#ffe8bc"/>
+<path d="M0 556L117 506L237 536L370 465L489 510L620 447L760 504L905 435L1059 490L1199 431L1325 475L1480 402L1603 461L1740 424L1920 471V833H0Z" fill="#68736a" opacity=".55"/>
+<path d="M0 800H1920V1080H0Z" fill="url(#sea)"/><path d="M0 800Q250 769 460 800T882 792T1325 800T1920 781" fill="none" stroke="#f3d59a" stroke-width="6"/>
+<!-- Blue and white Tunisian medina, arches, shutters and roof pergola. -->
+<g fill="#f3ecd9" transform="translate(0 100)"><path d="M126 687V421H238V353H447V410H564V687Z"/><path d="M579 687V450H680V391H818V420H925V687Z"/><path d="M960 687V424H1091V372H1237V402H1330V687Z"/><path d="M1370 687V454H1470V395H1645V436H1760V687Z"/></g>
+<g fill="#21556a" transform="translate(0 100)"><path d="M103 415H255V437H103ZM551 443H702V466H551ZM930 418H1114V441H930ZM1339 445H1490V467H1339Z"/><path d="M172 687V548Q182 494 219 548V687ZM359 687V538Q382 478 407 538V687ZM640 687V560Q672 506 701 560V687ZM1031 687V544Q1062 480 1093 544V687ZM1450 687V560Q1482 502 1514 560V687Z"/><path d="M268 531H326V585H268ZM459 522H516V576H459ZM744 548H801V598H744ZM1170 524H1225V579H1170ZM1569 536H1626V590H1569Z"/></g>
+<g transform="translate(0 100)" stroke="#ddb870" stroke-width="8" opacity=".75"><path d="M278 536V581M292 536V581M306 536V581M468 527V572M482 527V572M496 527V572M755 552V594M770 552V594M785 552V594M1180 529V576M1195 529V576M1210 529V576"/></g>
+<path d="M0 702H1920" stroke="#e6c57d" stroke-width="3" opacity=".55"/>
+<!-- Solar rows turn into the promenade. -->
+<g transform="translate(180 620)"><path d="M0 132L48 0H432L486 132Z" fill="#a57d50"/><g fill="url(#glass)" stroke="#98d7d4" stroke-width="5"><path d="M30 105L65 15H148L119 105Z"/><path d="M157 105L181 15H265L247 105Z"/><path d="M282 105L293 15H379L378 105Z"/></g><path d="M72 15L50 105M201 15L181 105M329 15L329 105" stroke="#ddb568" stroke-width="7"/></g>
+<g transform="translate(790 655)" stroke="#f8efdd" stroke-width="7"><path d="M0 32V130M134 4V130M270 39V130" stroke="#947754" stroke-width="15"/><g fill="none"><path d="M-43 30Q0 0 43 30M91 3Q134-28 177 3M226 37Q270 7 314 37"/><path d="M0 32L-37-2M0 32L38-7M134 4L95-26M134 4L175-22M270 39L232 8M270 39L310 11"/></g></g>
+<!-- Renewable wind sculpture and an arch framed with the Tunisian star. -->
+<g transform="translate(1655 714)" stroke="#f2eadc" stroke-width="8"><path d="M0 40V180" stroke="#b7a27b" stroke-width="14"/><path d="M0 40L-57-11M0 40L64 0M0 40L-2 112"/></g>
+<g transform="translate(1082 705)"><path d="M-125 0V-114Q-125-188 0-188Q125-188 125-114V0" fill="none" stroke="#e8d7b2" stroke-width="22"/><path d="M-111 0V-111Q-111-173 0-173Q111-173 111-111V0" fill="none" stroke="#21566a" stroke-width="10"/><g transform="translate(0,-110)" fill="#df403b"><path d="M0-36L9-12L34-11L15 4L22 29L0 15L-22 29L-15 4L-34-11L-9-12Z"/></g></g>
+<!-- Workers share the public spaces. -->
+<g transform="translate(652 690)"><circle cy="-50" r="18" fill="#bb7f5d"/><path d="M-26-30H26L40 47H-40Z" fill="#d9694c"/><path d="M-18 43L-22 105M18 43L24 105" stroke="#233d43" stroke-width="17"/><path d="M23-10L64-31" stroke="#bd805e" stroke-width="12"/></g>
+<g transform="translate(1211 690)"><circle cy="-50" r="18" fill="#e2ae7a"/><path d="M-27-30H27L40 47H-40Z" fill="#e5b44f"/><path d="M-18 43L-22 105M18 43L24 105" stroke="#26404a" stroke-width="17"/><path d="M-23-7L-59-24M24-6L61-27" stroke="#dda372" stroke-width="12"/></g>
+<g transform="translate(1510 710)"><circle cy="-44" r="16" fill="#a96c50"/><path d="M-24-24H24L34 39H-34Z" fill="#5aa6a0"/><path d="M-15 38L-18 91M15 38L19 91" stroke="#263b41" stroke-width="15"/></g>
+<text x="142" y="118" fill="#f7f0e4" font-family="monospace" font-size="20" letter-spacing="6">A TUNISIAN VISION OF WORK IN 2050</text>
+<text x="142" y="250" fill="#f8f0e2" font-family="Arial,sans-serif" font-size="88" font-weight="700" letter-spacing="-4">A FUTURE WE</text>
+<text x="142" y="351" fill="#f2c777" font-family="Georgia,serif" font-size="108" font-style="italic">make together.</text>
+<text x="148" y="424" fill="#eff1e4" font-family="Arial,sans-serif" font-size="25">AI copilots · task robots · people-led teamwork</text>
+<g transform="translate(143 490)"><rect width="370" height="72" rx="2" fill="#123a42"/><path d="M0 0H8V72H0Z" fill="#df403b"/><text x="25" y="30" fill="#9ce0d4" font-family="monospace" font-size="14" letter-spacing="3">FOLLOW THE LIGHT</text><text x="25" y="54" fill="#f5ebda" font-family="Arial" font-size="19">Step into the shared world</text></g>
+</svg>

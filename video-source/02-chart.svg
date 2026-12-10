@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9dfcc"/><stop offset="1" stop-color="#b9c7b8"/></linearGradient><linearGradient id="red" x2="0" y2="1"><stop stop-color="#ee5147"/><stop offset="1" stop-color="#c93036"/></linearGradient><linearGradient id="blue" x2="1"><stop stop-color="#164352"/><stop offset="1" stop-color="#2a7180"/></linearGradient><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#19383a" stroke-opacity=".08" stroke-width="1"/></pattern></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
+<path d="M0 0H1920V152H0Z" fill="#132b30"/><path d="M0 144H1920V154H0Z" fill="#df403b"/>
+<text x="146" y="76" fill="#84d2c5" font-family="monospace" font-size="20" letter-spacing="7">FUTURE OF WORK · TUNISIA</text>
+<text x="146" y="126" fill="#f6f0e3" font-family="Arial,sans-serif" font-size="41" font-weight="700" letter-spacing="2">WHERE PEOPLE WORK WILL CHANGE.</text>
+<g transform="translate(1576 49)"><rect width="104" height="69.333" rx="4" fill="#df403b"/><circle cx="52" cy="34.667" r="17.333" fill="#fff"/><path d="M65 34.667A13 13 0 1 1 39 34.667A13 13 0 1 1 65 34.667ZM66.733 34.667A10.4 10.4 0 1 0 45.933 34.667A10.4 10.4 0 1 0 66.733 34.667Z" fill="#df403b" fill-rule="evenodd"/><path d="M55.467 26.867L57.3 32.267L63 32.267L58.383 35.6L60.15 41L55.467 37.667L50.783 41L52.55 35.6L47.933 32.267L53.633 32.267Z" fill="#df403b"/></g>
+<text x="148" y="232" fill="#34565a" font-family="monospace" font-size="18" letter-spacing="5">EMPLOYED PEOPLE BY SECTOR · %</text>
+<g transform="translate(143 286)">
+<text x="0" y="0" fill="#26464b" font-family="monospace" font-size="17" letter-spacing="3">BASELINE · Q3 2026</text><rect x="342" y="-20" width="17" height="17" fill="#154755"/><text x="372" y="-5" fill="#315257" font-family="Arial" font-size="19">INS OBSERVED</text>
+<rect x="1000" y="-20" width="17" height="17" fill="#dc443b"/><text x="1030" y="-5" fill="#8b403c" font-family="Arial" font-size="19">2050 CONCEPT</text>
+<text x="0" y="77" fill="#142d31" font-family="Arial" font-size="27" font-weight="700">Agriculture</text>
+<rect x="275" y="45" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="275" y="45" width="109" height="24" rx="12" fill="url(#blue)"/><text x="795" y="66" fill="#173d47" font-family="monospace" font-size="23" font-weight="700">13.1%</text>
+<rect x="1220" y="45" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="1220" y="45" width="150" height="24" rx="12" fill="url(#red)"/><text x="1358" y="66" text-anchor="end" fill="#fffaf0" font-family="monospace" font-size="21" font-weight="700">18%</text>
+<path d="M0 105H1792" stroke="#263b3b" stroke-opacity=".15"/>
+<text x="0" y="188" fill="#142d31" font-family="Arial" font-size="27" font-weight="700">Industry</text>
+<rect x="275" y="156" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="275" y="156" width="275" height="24" rx="12" fill="url(#blue)"/><text x="795" y="177" fill="#173d47" font-family="monospace" font-size="23" font-weight="700">33.0%</text>
+<rect x="1220" y="156" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="1220" y="156" width="250" height="24" rx="12" fill="url(#red)"/><text x="1458" y="177" text-anchor="end" fill="#fffaf0" font-family="monospace" font-size="21" font-weight="700">30%</text>
+<path d="M0 216H1792" stroke="#263b3b" stroke-opacity=".15"/>
+<text x="0" y="299" fill="#142d31" font-family="Arial" font-size="27" font-weight="700">Services</text>
+<rect x="275" y="267" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="275" y="267" width="449" height="24" rx="12" fill="url(#blue)"/><text x="795" y="288" fill="#173d47" font-family="monospace" font-size="23" font-weight="700">53.9%</text>
+<rect x="1220" y="267" width="500" height="24" rx="12" fill="#263b3b" fill-opacity=".1"/><rect x="1220" y="267" width="433" height="24" rx="12" fill="url(#red)"/><text x="1641" y="288" text-anchor="end" fill="#fffaf0" font-family="monospace" font-size="21" font-weight="700">52%</text>
+</g>
+<g transform="translate(145 795)"><rect width="1630" height="104" rx="4" fill="#15373c"/><path d="M0 0H10V104H0Z" fill="#df403b"/><text x="42" y="43" fill="#e9c27f" font-family="monospace" font-size="17" letter-spacing="2">2050 VALUES ARE ILLUSTRATIVE, NOT A FORECAST.</text><text x="42" y="77" fill="#e5eadd" font-family="Arial" font-size="21">Industry combines manufacturing + non-manufacturing industries. Sector shares sum to 100%.</text><text x="1185" y="72" fill="#d8ddd1" font-family="Arial" font-size="18">SOURCE: INS · Q3 2026</text></g>
+<text x="147" y="960" fill="#405a5b" font-family="monospace" font-size="17" letter-spacing="3">BASELINE MEASURED IN TUNISIA · 2050 IS A SHARED DESIGN CHALLENGE</text>
+<g opacity=".15" fill="#df403b"><path d="M1810 185L1852 210L1810 235L1768 210Z"/><path d="M1810 247L1852 272L1810 297L1768 272Z"/><path d="M1810 309L1852 334L1810 359L1768 334Z"/></g>
+</svg>

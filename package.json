@@ -1,0 +1,21 @@
+{
+  "name": "tunisia-2050-future-of-work",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "teaser": "node video-source/render.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "vite": "latest"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f24"/><stop offset=".52" stop-color="#142d31"/><stop offset="1" stop-color="#3b2927"/></linearGradient>
+  <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#e3b873" stop-opacity=".02"/><stop offset="1" stop-color="#e3b873" stop-opacity=".16"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#f4c879" stop-opacity=".8"/><stop offset="1" stop-color="#e8493f" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><circle cx="1240" cy="495" r="360" fill="url(#sun)" filter="url(#soft)"/>
+<path d="M0 734 Q360 632 770 752T1560 706T1920 730V1080H0Z" fill="#0c1b1e" opacity=".72"/>
+<path d="M0 816 Q310 690 670 835T1300 780T1920 817" fill="none" stroke="#dbb06b" stroke-opacity=".26" stroke-width="2"/>
+<g opacity=".15" stroke="#d4d3bd" stroke-width="2"><path d="M950 0V860M1080 0V860M1210 0V860M1340 0V860M1470 0V860M1600 0V860M1730 0V860"/><path d="M850 160H1870M850 300H1870M850 440H1870M850 580H1870M850 720H1870"/></g>
+<path d="M1160 930L1280 872L1397 892L1508 826L1598 844L1713 763L1798 782" fill="none" stroke="#ee5047" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#ee5047"><circle cx="1280" cy="702" r="10"/><circle cx="1508" cy="620" r="10"/><circle cx="1713" cy="480" r="11"/></g>
+<!-- A broken career ladder and a young worker in silhouette. -->
+<g stroke="#d3b276" stroke-width="13" fill="none" opacity=".78"><path d="M225 822L435 278M620 822L830 278"/><path d="M287 660L677 660M334 536L724 536M381 412L771 412M428 288L818 288"/></g>
+<path d="M514 483L575 513L548 552L603 575L558 624" fill="none" stroke="#ed4d44" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(425 703)"><circle cx="0" cy="-96" r="38" fill="#dca67a"/><path d="M-50-65Q0-102 50-65L76 65H-74Z" fill="#d85745"/><path d="M-30 58L-39 177M30 58L44 177" stroke="#18282b" stroke-width="28" stroke-linecap="round"/><path d="M-70-25L-122 36M66-26L120 9" stroke="#dca67a" stroke-width="19" stroke-linecap="round"/><path d="M-58 174L-90 190M42 174L84 190" stroke="#e8c27a" stroke-width="17" stroke-linecap="round"/></g>
+<path d="M142 856H858" stroke="#df463d" stroke-width="2" opacity=".8"/>
+<g transform="translate(1170 85)"><rect width="58" height="38.667" rx="2" fill="#e43f3b"/><circle cx="29" cy="19.333" r="9.667" fill="#fff"/><path d="M36.25 19.333A7.25 7.25 0 1 1 21.75 19.333A7.25 7.25 0 1 1 36.25 19.333ZM37.183 19.333A5.8 5.8 0 1 0 25.583 19.333A5.8 5.8 0 1 0 37.183 19.333Z" fill="#e43f3b" fill-rule="evenodd"/><path d="M30.867 14.983L31.89 17.983L35.057 17.983L32.49 19.833L33.47 22.833L30.867 20.983L28.263 22.833L29.243 19.833L26.677 17.983L29.843 17.983Z" fill="#e43f3b"/></g>
+<text x="1170" y="174" fill="#9fcac1" font-family="Arial,sans-serif" font-size="21" letter-spacing="7">TUNISIA · FIELD NOTE 01</text>
+<text x="1160" y="310" fill="#f6f0e4" font-family="Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-3">WHEN THE FIRST</text>
+<text x="1160" y="404" fill="#e6bb75" font-family="Georgia,serif" font-size="96" font-style="italic">rung breaks.</text>
+<text x="1170" y="486" fill="#c6d1c8" font-family="Arial,sans-serif" font-size="28">If routine entry jobs disappear,</text>
+<text x="1170" y="529" fill="#c6d1c8" font-family="Arial,sans-serif" font-size="28">where does a young worker begin?</text>
+<g transform="translate(1170 621)"><path d="M0 0H560" stroke="#ffffff" stroke-opacity=".22"/><text y="40" fill="#f0d08e" font-family="monospace" font-size="17" letter-spacing="2">SECURITY · SKILLS · FAIR ACCESS · HUMAN AGENCY</text></g>
+<g fill="#fff" opacity=".32"><circle cx="1020" cy="188" r="2"/><circle cx="1142" cy="240" r="3"/><circle cx="925" cy="355" r="2"/><circle cx="1238" cy="649" r="2"/><circle cx="1034" cy="693" r="3"/></g>
+</svg>
